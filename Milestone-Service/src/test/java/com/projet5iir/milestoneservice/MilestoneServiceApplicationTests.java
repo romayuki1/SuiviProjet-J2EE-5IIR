@@ -1,0 +1,13 @@
+package com.projet5iir.milestoneservice;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class MilestoneServiceApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
